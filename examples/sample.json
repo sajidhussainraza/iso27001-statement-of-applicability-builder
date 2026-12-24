@@ -1,0 +1,46 @@
+{
+  "controls": [
+    {
+      "id": "A.5.1",
+      "title": "Policies for information security",
+      "applicable": true,
+      "status": "implemented",
+      "justification": "Core ISMS"
+    },
+    {
+      "id": "A.6.3",
+      "title": "Awareness and training",
+      "applicable": true,
+      "status": "partial",
+      "justification": "Staff risk"
+    },
+    {
+      "id": "A.7.4",
+      "title": "Physical security monitoring",
+      "applicable": true,
+      "status": "implemented",
+      "justification": "Office"
+    },
+    {
+      "id": "A.8.13",
+      "title": "Information backup",
+      "applicable": true,
+      "status": "implemented",
+      "justification": "Ransomware"
+    },
+    {
+      "id": "A.8.24",
+      "title": "Use of cryptography",
+      "applicable": true,
+      "status": "not_implemented",
+      "justification": "Data protection"
+    },
+    {
+      "id": "A.8.30",
+      "title": "Outsourced development",
+      "applicable": false,
+      "status": "not_implemented",
+      "justification": ""
+    }
+  ]
+}
